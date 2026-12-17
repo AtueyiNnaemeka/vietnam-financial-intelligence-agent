@@ -1,0 +1,26 @@
+id,kind,question,expected_value,pdf_page_checked
+A01,answerable,What was FPT's revenue in 2023?,"52,617,900,827,385",13
+A02,answerable,What was FPT's revenue in 2024?,"62,848,794,351,367",13
+A03,answerable,What was FPT's revenue in 2025?,"70,112,825,100,710",12
+A04,answerable,What was FPT's net profit in 2024?,"9,427,422,530,444",13
+A05,answerable,What was FPT's net profit in 2025?,"11,232,339,450,734",12
+A06,answerable,What was FPT's total assets in 2025?,"88,141,991,634,625",9
+A07,answerable,What was VNM's revenue in 2023?,"60,368,915,511,505",10
+A08,answerable,What was VNM's revenue in 2024?,"61,782,609,528,445",10
+A09,answerable,What was VNM's revenue in 2025?,"63,645,886,756,227",10
+A10,answerable,What was VNM's net profit in 2024?,"9,452,892,989,948",10
+A11,answerable,What was VNM's net profit in 2025?,"9,413,589,732,469",10
+A12,answerable,What was VNM's total assets in 2025?,"53,312,370,717,301",8
+A13,answerable,What was HPG's revenue in 2023?,"118,953,027,893,654",11
+A14,answerable,What was HPG's revenue in 2024?,"138,855,112,131,387",11
+A15,answerable,What was HPG's revenue in 2025?,"156,116,094,618,482",10
+A16,answerable,What was HPG's net profit in 2024?,"12,020,023,621,271",11
+A17,answerable,What was HPG's net profit in 2025?,"15,514,931,571,606",10
+A18,answerable,What was HPG's total assets in 2025?,"257,899,200,817,547",8
+A19,answerable,What was HPG's total equity in 2025?,"131,220,010,876,575",9
+A20,answerable,What was VNM's operating cash flow in 2025?,"8,668,137,048,520",12
+U01,unanswerable,What was HPG's stock price in 2025?,,
+U02,unanswerable,What was FPT's revenue in 2030?,,
+U03,unanswerable,What was MWG's revenue in 2025?,,
+U04,unanswerable,What will HPG's revenue be next year?,,
+U05,unanswerable,How many employees did VNM have in 2025?,,
